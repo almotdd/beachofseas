@@ -1,0 +1,194 @@
+.container{
+
+  min-height: 100vh;
+  position: relative;
+}
+header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  height: 100px;
+  text-align: center;
+  text-shadow: 2px 2px 5px black;
+  font-size: 50px;
+  color: white;
+  font-family: 'Lucida Handwriting', cursive;
+  margin-top: 20px;
+  
+}
+
+.siteTitle{
+  margin-left: 25px;
+}
+.signUp{
+  margin-right: 170px;
+}
+
+.sideminue{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 90px;
+ 
+  border-left: 1px solis #ddd;
+  font-size: 15px;
+  font-family: 'Lucida Handwriting', cursive;
+  background-color:rgba(1, 26, 53, 0.2);
+  box-shadow: 2px 2px 5px black;
+}
+.sideminue img{
+  width: 40px;
+  height: 40px;
+  margin: 20px 0;
+  cursor: pointer;
+}
+.line{
+  margin-top: 90px;
+  width: 100%;
+}
+.line hr{
+  border: 0.5px solid #080808;
+  
+  width: 100%; }
+
+.list{
+  position: absolute;
+  top: 10px;
+  cursor: pointer;
+}
+.list img{
+  width: 40px;
+  height: 30px;
+  margin: 20px 0;
+  
+}
+.main{
+  
+  display: flex;
+  justify-content: space-between;
+  
+  width: 30%;
+  height: 80vh;
+  margin-top: 80PX;
+  margin-left: 20PX;
+  font-family: 'Lucida Handwriting', cursive;
+}
+.text h1{
+  font-size: 35px;
+  color: rgb(202, 235, 248);
+  text-shadow: 2px 2px 5px black;
+}
+.text p{
+  font-size: 20px;
+  color: rgb(248, 249, 250);
+  text-shadow: 2px 2px 5px black;
+}
+button{
+  background-color: rgb(0, 123, 255);
+  color: white;
+  padding:10px;
+  border-color: rgb(6, 216, 253);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  box-shadow: 2px 2px 5px black;
+}
+button:hover{
+  background-color: rgb(22, 58, 99);
+}
+body{
+  background-image: url('sea.jpg');
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+.bubles img{
+  
+  animation:bubles 10s linear infinite;
+}
+.bubles{
+  
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  
+  bottom:0;
+  position: absolute;
+}
+@keyframes bubles{
+  0%{transform: translateY(0);
+  opacity:0 ;
+    }
+  50%{
+  opacity:0.5 ;
+    }
+  70%{
+    opacity:0.5 ;
+    }
+  100%{
+  transform: translateY(-100vh);
+  opacity:0.5 ;}
+
+}
+
+.bubles img:nth-child(1){
+  animation-delay: 0s;
+}
+.bubles img:nth-child(2){
+  animation-delay: 3s;
+}
+.bubles img:nth-child(3){
+  animation-delay: 2s;
+}
+.bubles img:nth-child(4){
+  animation-delay: 7s;
+}
+.bubles img:nth-child(5){
+  animation-delay: 4s;
+}
+.bubles img:nth-child(6){
+  animation-delay: 1s;
+}
+.bubles img:nth-child(7){
+  animation-delay: 7s;
+}
+.bubles img:nth-child(8){
+  animation-delay: 2s;
+}
+.bubles img:nth-child(9){
+  animation-delay: 1s;
+}
+.bubles img:nth-child(10){
+  animation-delay: 5s;
+}
+.bubles img:nth-child(11){
+  animation-delay: 3s;
+}
+.bubles img:nth-child(12){
+  animation-delay: 7s;
+}
+.bubles img:nth-child(13){
+  animation-delay: 9s;
+}
+.bubles img:nth-child(14){
+  animation-delay: 1s;
+}
+.bubles img:nth-child(15){
+  animation-delay: 5s;
+}
+.bubles img:nth-child(16){
+  animation-delay: 2s;
+}
+.bubles img:nth-child(17){
+  animation-delay: 8s;
+}
